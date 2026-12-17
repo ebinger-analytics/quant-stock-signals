@@ -1,6 +1,6 @@
 # Quantitative Stock Market Signal — Live Track Record
 
-**As of Date:** `2026-12-14` | **Trading Days:** `141`
+**As of Date:** `2026-12-15` | **Trading Days:** `142`
 
 ![Institutional Performance Chart](./latest_institutional_performance_chart.png)
 
@@ -8,21 +8,21 @@
 
 | Metric | CHF Portfolio | EUR Portfolio |
 | :--- | :---: | :---: |
-| **Market Exposure** | 53.90% | 59.57% |
+| **Market Exposure** | 53.52% | 59.15% |
 | **Cumulative Portfolio Return** | +40.31% | +18.63% |
-| **Cumulative Benchmark Return** | +10.49% | +4.62% |
-| **Cumulative Active Return** | +29.82% | +14.01% |
-| **Annualized Return (CAGR)** | +83.19% | +35.71% |
-| **Benchmark CAGR** | +19.53% | +8.41% |
-| **Portfolio Sharpe Ratio** | 4.12 | 2.42 |
-| **Benchmark Sharpe Ratio** | 1.53 | 0.69 |
-| **Sortino Ratio** | 8.21 | 4.01 |
-| **Calmar Ratio** | 15.57 | 7.20 |
-| **Information Ratio** | 2.69 | 1.79 |
-| **Annualized Alpha** | +54.50% | +26.67% |
-| **Beta** | 0.39 | 0.53 |
+| **Cumulative Benchmark Return** | +8.52% | +3.16% |
+| **Cumulative Active Return** | +31.79% | +15.48% |
+| **Annualized Return (CAGR)** | +82.41% | +35.42% |
+| **Benchmark CAGR** | +15.61% | +5.67% |
+| **Portfolio Sharpe Ratio** | 4.11 | 2.41 |
+| **Benchmark Sharpe Ratio** | 1.23 | 0.49 |
+| **Sortino Ratio** | 8.18 | 4.00 |
+| **Calmar Ratio** | 15.42 | 7.14 |
+| **Information Ratio** | 2.85 | 1.96 |
+| **Annualized Alpha** | +55.51% | +27.86% |
+| **Beta** | 0.38 | 0.52 |
 | **Up Capture Ratio** | 69.39% | 73.70% |
-| **Down Capture Ratio** | -5.35% | 38.47% |
+| **Down Capture Ratio** | -5.10% | 37.15% |
 | **Portfolio Max Drawdown** | -5.34% | -4.96% |
 | **Benchmark Max Drawdown** | -7.40% | -8.33% |
 | **Daily CVaR (95%)** | -1.65% | -1.72% |
